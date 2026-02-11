@@ -1,0 +1,68 @@
+body{
+    background-color: #ffff;
+}
+
+.img-hero{
+    background-image:url("img/abstract-luxury-glowing-lines-curved-overlapping-on-dark-blue-background-template-premium-award-design-free-vector.jpg");
+    background-size: cover;
+    
+}
+
+.hero-txt{
+    text-align: center;
+    padding-top: 200px;
+}
+
+#oferta{
+    padding-top: 150px;
+    padding-bottom: 150px;
+}
+
+.icono{
+    color:navy;
+
+}
+
+.oferta-txt{
+    text-align: center;
+}
+
+.sec-txt{
+    padding-top: 100px;
+}
+
+.sec-txt2{
+    padding-top: 180px;
+}
+
+.sec-txt h1{
+    text-align:justify;
+    font-size: 24px;
+}
+
+.sec-txt2 h1{
+    text-align:justify;
+    font-size: 24px;
+}
+
+.sec-txt p{
+    text-align: justify;
+}
+
+#formulario{
+    background-image: url("D:\Diseño Web 2\Prueba\img\abstract-luxury-glowing-lines-curved-overlapping-on-dark-blue-background-template-premium-award-design-free-vector.jpg");
+}
+
+.icono-ft1{
+    padding-left: 10px;
+    color: blue;
+}
+
+.icono-ft2{
+    padding-right: 10px;
+    color: blue;
+}
+
+.icono-ft3{
+   color: blue; 
+}
